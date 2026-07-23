@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" role="img" aria-label="Michel Am�rico da Silva">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04133d"/>
+      <stop offset="100%" stop-color="#123a7a"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#45dbfc"/>
+      <stop offset="100%" stop-color="#7ee8ff"/>
+    </linearGradient>
+  </defs>
+  <circle cx="125" cy="125" r="125" fill="url(#bg)"/>
+  <circle cx="125" cy="125" r="118" fill="none" stroke="#45dbfc" stroke-width="3" opacity="0.45"/>
+  <text x="125" y="142" text-anchor="middle" fill="url(#text)" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700">MA</text>
+</svg>
